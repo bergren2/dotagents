@@ -1,0 +1,2 @@
+# dotagents
+.agents/
